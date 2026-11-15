@@ -1,0 +1,11 @@
+filters:
+  or:
+    - file.folder == "Diseño/Proyectos"
+    - file.folder == "content/Diseño/Proyectos"
+views:
+  - type: cards
+    name: Proyectos
+    sort:
+      - property: date
+        direction: DESC
+    image: note.cover
